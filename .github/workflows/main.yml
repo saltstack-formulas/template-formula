@@ -25,7 +25,7 @@ jobs:
     name: Lint / `pre-commit`
     needs: should-run
     if: fromJSON(needs.should-run.outputs.should-run)
-    container: techneg/ci-pre-commit:v2.5.70@sha256:e4c604e1697732ea3a5cd9ecdd8bebd222337f49b8ecae21c3abd423541a0d4f
+    container: techneg/ci-pre-commit:v2.5.71@sha256:27359a89242ff578c9f7a5024133ac148a194b9f38d15d6441ea6bcd9896ad00
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -88,7 +88,7 @@ jobs:
         with:
           detached: true
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: ruby/setup-ruby@be3c7df29b3349ec6bcfc6b4792f1cf9f5237d18 # v1.343.0
+      - uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4 # v1.346.0
         with:
           bundler-cache: true
           ruby-version: '3.1'
@@ -101,7 +101,7 @@ jobs:
       issues: write
       pull-requests: write
       checks: read
-    container: techneg/ci-semantic-release:v1.2.69@sha256:485a885cdbacfc62e773303dd0aacac852ce8a1def2b67466c118b02f4307e16
+    container: techneg/ci-semantic-release:v1.2.70@sha256:c78ab0568fe8ae39bfaaf7aebe1dbc91dd948094cc03c4435f3c6ea2bfef3e0d
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
