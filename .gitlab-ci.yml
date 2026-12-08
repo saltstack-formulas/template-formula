@@ -15,11 +15,11 @@
   stage_test: &stage_test 'test'
   # `image`
   # yamllint disable rule:line-length
-  image_commitlint: &image_commitlint 'techneg/ci-commitlint:v1.1.168@sha256:3425b0551797041975d76eb16559624a69a8093194715fd01c0313430d5bfe36'
-  image_dindruby: &image_dindruby 'techneg/ci-docker-python-ruby:v2.2.138@sha256:f72f26ff0af87de842a1a6c7fe620b65ef018889e39af4628647099e4e1c44ea'
-  image_dindrubybionic: &image_dindrubybionic 'techneg/ci-docker-python-ruby:v2.2.138@sha256:f72f26ff0af87de842a1a6c7fe620b65ef018889e39af4628647099e4e1c44ea'
-  image_precommit: &image_precommit 'techneg/ci-pre-commit:v2.5.71@sha256:27359a89242ff578c9f7a5024133ac148a194b9f38d15d6441ea6bcd9896ad00'
-  image_semantic-release: &image_semanticrelease 'techneg/ci-semantic-release:v1.2.70@sha256:c78ab0568fe8ae39bfaaf7aebe1dbc91dd948094cc03c4435f3c6ea2bfef3e0d'
+  image_commitlint: &image_commitlint 'techneg/ci-commitlint:v1.1.169@sha256:8fa8cf3a6516cf3c6af5194ae5b39086bf6671091a72aefe3587822d04eb20a4'
+  image_dindruby: &image_dindruby 'techneg/ci-docker-python-ruby:v2.2.139@sha256:be64be8c6a7c1f34b3ceacbe4578f6882f1e9272759251017b1d0a555679a6e9'
+  image_dindrubybionic: &image_dindrubybionic 'techneg/ci-docker-python-ruby:v2.2.139@sha256:be64be8c6a7c1f34b3ceacbe4578f6882f1e9272759251017b1d0a555679a6e9'
+  image_precommit: &image_precommit 'techneg/ci-pre-commit:v2.5.72@sha256:cd492d87d4fa57b5166de034fb0380fb60a29b36a44a924843f7242caf469d8c'
+  image_semantic-release: &image_semanticrelease 'techneg/ci-semantic-release:v1.2.71@sha256:5d8ea2787324990dbd197572c74610caf73d36b2c73792ae902dd43a87c55fc9'
   # `services`
   services_docker_dind: &services_docker_dind
     - 'docker:29.10.1-dind@sha256:788c403e819858c41171119a6fa32ac79431d3ea5b50596a9712a5a7db5a1679'
