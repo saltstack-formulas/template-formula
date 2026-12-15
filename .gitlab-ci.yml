@@ -22,7 +22,7 @@
   image_semantic-release: &image_semanticrelease 'techneg/ci-semantic-release:v1.2.71@sha256:5d8ea2787324990dbd197572c74610caf73d36b2c73792ae902dd43a87c55fc9'
   # `services`
   services_docker_dind: &services_docker_dind
-    - 'docker:29.10.1-dind@sha256:788c403e819858c41171119a6fa32ac79431d3ea5b50596a9712a5a7db5a1679'
+    - 'docker:29.10.1-dind@sha256:637dfe00c0d4978768f4037864ecf8cb35f7a7ca6125f588fda21846f324141f'
   # yamllint enable rule:line-length
   # `variables`
   # https://forum.gitlab.com/t/gitlab-com-ci-caching-rubygems/5627/3
